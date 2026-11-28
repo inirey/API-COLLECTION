@@ -105,7 +105,7 @@ Daftar API untuk kebutuhan Whatsapp bot
 | Dluxtzy API | [Wahyubotz78](https://github.com/Wahyubotz78) | [Link](https://api.dluxtzy.my.id) | `Aktif` | API Collection | `APIKEY` |
 | Genux API | [Genux Official](https://github.com/genux-official) | [Link](https://api.genux.me) | `Aktif` | API Collection | `APIKEY` |
 | onepunya api| [onepunya/mr.one.id](https://onepunya.github.io/siswanda-fox_onepunya-/) | [Link](https://onepunya.qzz.io) | `Aktif` | API Collection | `TIDAK` |
-| Vexnory Group | Vexnory Group | [Link](https://api.snovia.dpdnsorg) | `Aktif` | API Collection | `APIKEY` |
+| Snovia REST API | Vexnory Group | [Link](https://api.snovia.dpdnsorg) | `Aktif` | API Collection | `APIKEY` |
 
 ## :fire: Tambahan
 
